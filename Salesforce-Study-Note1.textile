@@ -196,15 +196,11 @@
                     </div>
                 <!--</div>-->
             </apex:outputPanel>
-	         <!--<div style="margin-left:20px;margin-bottom:50px;" class="{!if(TruePage=null,'hide','')}">
-		            <apex:commandLink id="commandLink1" action="{!firstB}" rendered="true" value="最初へ" styleClass="linkBtn"/>
-					<apex:commandLink id="commandLink2" action="{!previousB}" rendered="true" value="前へ" styleClass="linkBtn"/>
-					<apex:commandLink id="commandLink3" action="{!nextB}" rendered="{!HasNextFlag}" value="次へ" styleClass="linkBtn"/>
-					<apex:commandLink id="commandLink4" action="{!lastB}" rendered="{!HasNextFlag}" value="最後へ" styleClass="linkBtn"/>
-			 </div>-->
+
 	        </div>
-<!--oncomplete在function执行完action后执行-->
-	    <apex:actionFunction name="doSearch" action="{!doSearch}" rerender="frmId" oncomplete="doSize();"></apex:actionFunction>
+            <!--oncomplete在function执行完action后执行-->
+	    <apex:actionFunction name="doSearch" action="{!doSearch}" rerender="frmId" oncomplete="doSize();"> 
+            </apex:actionFunction>
         </apex:form>
     </body>
 </apex:page>

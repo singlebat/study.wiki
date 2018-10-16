@@ -4,14 +4,14 @@
         <apex:stylesheet value="{!$Resource.animate_css}"/>
         <apex:styleSheet value="{!$Resource.status_slider_popup_css}"/>      
         <!-- Import the Design System style sheet -->
-//使用这个可以导入slds
+<!-- 使用这个可以导入slds-->
       	<apex:slds />
-//使用链接的方式导入JQuery
+<!-- 使用链接的方式导入JQuery-->
         <script src="https://code.jquery.com/jquery-1.11.1.js"></script>         
         <script src="{!URLFOR($Resource.jquery_mmenu_min_js)}"></script>
         <script src="{!URLFOR($Resource.knob_js)}"></script>
         <script src="{!URLFOR($Resource.jquery_layout_js)}"></script>
-//调用JQuery的插件。只需引用即可。更多功能，可以去https://www.jqueryscript.net/上查找
+<!--调用JQuery的插件。只需引用即可。更多功能，可以去https://www.jqueryscript.net/上查找-->
         <script src="{!URLFOR($Resource.FixTableHeader)}"></script>
 	    <style type="text/css">
 	        #vf-page .linkBtn { 
@@ -203,7 +203,7 @@
 					<apex:commandLink id="commandLink4" action="{!lastB}" rendered="{!HasNextFlag}" value="最後へ" styleClass="linkBtn"/>
 			 </div>-->
 	        </div>
-//oncomplete在function执行完action后执行
+<!--oncomplete在function执行完action后执行-->
 	    <apex:actionFunction name="doSearch" action="{!doSearch}" rerender="frmId" oncomplete="doSize();"></apex:actionFunction>
         </apex:form>
     </body>
